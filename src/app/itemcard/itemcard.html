@@ -1,0 +1,11 @@
+<div class="card" style="width: 18rem;" routerLink="/ppage/{{ item.id }}" >
+  <img [src]="item.image" class="card-img-top" [alt]="item.title">
+  <div class="card-body">
+    <h5 class="card-title bg-warning rounded">{{ item.title }}</h5>
+    <p class="card-text">{{ item.description }}</p>
+    <p class="card-text">${{ item.price }}</p>
+    <a class="btn btn-primary">Open</a>
+  </div>
+</div>
+    
+   
